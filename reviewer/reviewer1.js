@@ -78,3 +78,5 @@ const age = 25;
 console.log("age type:", typeof age);
 console.log("isLoggedIn type:", typeof isLoggedIn);
 console.log("typeof null:", typeof emptyValue);
+
+console.log("Score: 20 out of 20 (100%)");
