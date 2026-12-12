@@ -1,0 +1,10 @@
+let botName = "teacherBot";
+console.log("Hi there!");
+let greeting = `My name is ${botName}.`;
+console.log(greeting);
+let subject = "JavaScript";
+let topic = "strings";
+let sentence = `Today, you will learn about ${topic} in ${subject}.`;
+console.log(sentence);
+let strLengthIntro = `Here is an example of using the length property on the word ${subject}.`;
+console.log(strLengthIntro);
